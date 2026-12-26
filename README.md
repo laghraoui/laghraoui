@@ -1,4 +1,4 @@
-# Hi, I'm El Mehdi Laghraoui 👋
+# Hi, I'm El Mehdi LAGHRAOUI 👋
 
 **Senior Fullstack Engineer — Java / Spring Boot, Angular & Vue.js**
 📍 Casablanca, Morocco · 💼 Cegedim Maroc
